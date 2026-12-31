@@ -1,0 +1,19 @@
+name: barcode_display
+description: Widget agnóstico que dibuja un código de barras lineal a partir de sus módulos (CustomPainter).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.27.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
